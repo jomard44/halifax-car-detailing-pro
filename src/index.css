@@ -27,9 +27,3 @@
     font-family: var(--font-heading);
   }
 }
-
-@layer components {
-  .input-field {
-    @apply w-full px-4 py-3 rounded-lg border border-gray-200 bg-white text-brand-dark placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-primary/30 focus:border-brand-primary transition-colors text-sm;
-  }
-}
