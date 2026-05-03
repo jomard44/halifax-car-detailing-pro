@@ -1,23 +1,45 @@
-import { Droplets, Car, Sparkles } from "lucide-react";
+import { Droplets, Car, Sparkles, PlusCircle } from "lucide-react";
 
 const services = [
   {
-    icon: Droplets,
-    name: "Exterior Wash",
-    desc: "Hand wash, wheel clean, tire shine & window treatment.",
-    price: "From $50",
+    icon: Car,
+    name: "Exterior Detailing",
+    desc: "Hand wash, tire & rim cleaning, bug & tar removal, dry, spray wax protection.",
+    prices: [
+      { vehicle: "Sedan", range: "$60 – $80" },
+      { vehicle: "SUV / Truck", range: "$70 – $90" },
+      { vehicle: "Large SUV / Van", range: "$90 – $110" },
+    ],
   },
   {
-    icon: Car,
-    name: "Interior Clean",
-    desc: "Full vacuum, dashboard wipe-down, leather care & odor removal.",
-    price: "From $80",
+    icon: Droplets,
+    name: "Interior Detailing",
+    desc: "Full vacuum, steam cleaning, wipe down of all surfaces, light stain removal, odor treatment.",
+    prices: [
+      { vehicle: "Sedan", range: "$80 – $100" },
+      { vehicle: "SUV / Truck", range: "$100 – $130" },
+      { vehicle: "Large SUV / Van", range: "$130 – $160" },
+    ],
   },
   {
     icon: Sparkles,
-    name: "Full Detail",
-    desc: "Complete interior + exterior for a showroom-level finish.",
-    price: "From $150",
+    name: "Full Detail (Interior + Exterior)",
+    desc: "Complete interior + exterior detail with deep cleaning for a like-new finish.",
+    prices: [
+      { vehicle: "Sedan", range: "$140 – $170" },
+      { vehicle: "SUV / Truck", range: "$160 – $200" },
+      { vehicle: "Large SUV / Van", range: "$200 – $240" },
+    ],
+  },
+  {
+    icon: PlusCircle,
+    name: "Add-On Services",
+    desc: "Extra services available on top of any package.",
+    prices: [
+      { vehicle: "Pet Hair Removal", range: "+$20 – $40" },
+      { vehicle: "Heavy Stain Removal", range: "+$20 – $50" },
+      { vehicle: "Extra Dirty Fee", range: "+$20+" },
+    ],
   },
 ];
 
@@ -27,14 +49,15 @@ export default function Services() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-14">
           <h2 className="text-3xl md:text-4xl font-bold text-brand-primary mb-3">
-            What We Offer
+            Our Services &amp; Pricing
           </h2>
           <p className="text-gray-600 max-w-lg mx-auto">
-            Professional detailing services for every vehicle and every budget.
+            Professional detailing services for every vehicle. Prices may vary
+            depending on vehicle condition and size.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {services.map((s) => (
             <div
               key={s.name}
@@ -46,10 +69,22 @@ export default function Services() {
               <h3 className="text-lg font-bold text-brand-dark mb-1">
                 {s.name}
               </h3>
-              <p className="text-sm text-gray-600 mb-3 leading-relaxed">
+              <p className="text-sm text-gray-600 mb-4 leading-relaxed">
                 {s.desc}
               </p>
-              <p className="text-brand-accent font-bold">{s.price}</p>
+              <ul className="space-y-2">
+                {s.prices.map((p) => (
+                  <li
+                    key={p.vehicle}
+                    className="flex items-center justify-between text-sm"
+                  >
+                    <span className="text-gray-700">{p.vehicle}</span>
+                    <span className="font-bold text-brand-accent">
+                      {p.range}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
           ))}
         </div>

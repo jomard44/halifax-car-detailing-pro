@@ -17,20 +17,21 @@ export default function Hero() {
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-32 w-full">
         <div className="max-w-xl">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
-            Premium Car <span className="text-brand-accent">Detailing</span> in
-            Halifax
+            Mobile Car <span className="text-brand-accent">Detailing</span> Pro
           </h1>
           <p className="text-lg text-gray-300 mb-8 leading-relaxed">
-            Professional mobile detailing — we come to you. Eco-friendly
-            products, expert results, satisfaction guaranteed.
+            We bring high-quality car cleaning services directly to your home or
+            workplace in Halifax, Dartmouth, Bedford &amp; surrounding areas.
+            Your vehicle will look and feel like new — without you having to go
+            anywhere.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
-              href="tel:+19025551234"
+              href="tel:+19024035440"
               className="inline-flex items-center justify-center gap-2 bg-brand-accent text-white font-semibold px-7 py-3.5 rounded-lg hover:bg-red-700 transition-colors shadow-lg"
             >
               <Phone className="w-5 h-5" />
-              Call (902) 555-1234
+              Call (902) 403-5440
             </a>
             <a
               href="#services"

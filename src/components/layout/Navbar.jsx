@@ -3,6 +3,8 @@ import { Menu, X, Phone } from "lucide-react";
 
 const links = [
   { href: "#services", label: "Services" },
+  { href: "#why-us", label: "Why Us" },
+  { href: "#booking", label: "Book Now" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -15,10 +17,10 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           <a href="#" className="flex items-center gap-2">
             <div className="w-9 h-9 bg-brand-primary rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold">H</span>
+              <span className="text-white font-bold">M</span>
             </div>
             <span className="font-bold text-brand-primary text-lg hidden sm:block">
-              Halifax Detailing
+              Mobile Detailing Pro
             </span>
           </a>
 
@@ -33,11 +35,11 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="tel:+19025551234"
+              href="tel:+19024035440"
               className="inline-flex items-center gap-2 bg-brand-accent text-white text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-red-700 transition-colors"
             >
               <Phone className="w-4 h-4" />
-              (902) 555-1234
+              (902) 403-5440
             </a>
           </div>
 
@@ -64,11 +66,11 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+19025551234"
+            href="tel:+19024035440"
             className="flex items-center justify-center gap-2 bg-brand-accent text-white font-semibold py-2.5 rounded-lg mt-2"
           >
             <Phone className="w-4 h-4" />
-            (902) 555-1234
+            (902) 403-5440
           </a>
         </div>
       )}
